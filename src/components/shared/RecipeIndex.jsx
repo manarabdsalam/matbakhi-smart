@@ -6,7 +6,9 @@ import { recipes as allRecipes } from '@/lib/kitchen'
 import { useLanguage } from '@/state/contexts'
 import { DishArch, DishCover } from './DishPhoto'
 
-const recipes = allRecipes.slice(0, 8)
+// اتنين من كل نوع: شرقي وغربي وحلوياتهم
+const featured = ['koshari', 'beef-fattah', 'beef-burger', 'lasagna', 'cream-kunafa', 'umm-ali', 'cheesecake', 'brownies']
+const recipes = featured.map((id) => allRecipes.find((r) => r.id === id))
 
 // قايمة بأسماء الأطباق، والصورة الكبيرة بتتغير مع الطبق اللي عليه الماوس أو الكيبورد
 export function RecipeIndex() {

@@ -1,6 +1,6 @@
 [
   {
-    "id": "chicken-rice", "art": "chickenRice", "category": "home", "budget": 2, "servings": 4, "minutes": 60, "calories": 690,
+    "id": "chicken-rice", "art": "chickenRice", "category": "eastern", "budget": 2, "servings": 4, "minutes": 60, "calories": 690,
     "name": {"ar": "أرز بالدجاج والبهارات", "en": "Spiced chicken and rice"},
     "description": {"ar": "حلة واحدة بتكفي العيلة، والأرز بيتسوى في مرقة الدجاج.", "en": "A one-pot family meal with rice cooked in the chicken broth."},
     "ingredients": [["chicken", 600], ["rice", 400], ["onion", 2], ["tomato", 2], ["garlic", 3], ["oil", 3], ["spices", 2], ["salt", 1.5], ["water", 700]],
@@ -10,7 +10,7 @@
     }
   },
   {
-    "id": "shakshuka", "art": "shakshuka", "category": "fast", "budget": 1, "servings": 2, "minutes": 20, "calories": 350,
+    "id": "shakshuka", "art": "shakshuka", "category": "eastern", "budget": 1, "servings": 2, "minutes": 20, "calories": 350,
     "name": {"ar": "شكشوكة", "en": "Shakshuka"},
     "description": {"ar": "بيض على صلصة طماطم وفلفل، جاهزة في تلت ساعة.", "en": "Eggs poached in tomato and pepper sauce, ready in 20 minutes."},
     "ingredients": [["egg", 4], ["tomato", 4], ["onion", 1], ["pepper", 1], ["garlic", 2], ["oil", 2], ["salt", 0.5]],
@@ -20,7 +20,7 @@
     }
   },
   {
-    "id": "red-pasta", "art": "pasta", "category": "fast", "budget": 1, "servings": 4, "minutes": 25, "calories": 560,
+    "id": "red-pasta", "art": "pasta", "category": "western", "budget": 1, "servings": 4, "minutes": 25, "calories": 560,
     "name": {"ar": "مكرونة بالصلصة والجبنة", "en": "Pasta with tomato and cheese"},
     "description": {"ar": "أكلة سريعة بمكونات موجودة في أغلب البيوت.", "en": "A quick dinner from things most kitchens already have."},
     "ingredients": [["pasta", 400], ["sauce", 400], ["cheese", 80], ["garlic", 3], ["oil", 2], ["salt", 1]],
@@ -30,7 +30,7 @@
     }
   },
   {
-    "id": "koshari", "art": "koshari", "category": "home", "budget": 1, "servings": 4, "minutes": 70, "calories": 730,
+    "id": "koshari", "art": "koshari", "category": "eastern", "budget": 1, "servings": 4, "minutes": 70, "calories": 730,
     "name": {"ar": "كشري", "en": "Koshari"},
     "description": {"ar": "أرز وعدس ومكرونة مع صلصة وبصل مقرمش.", "en": "Rice, lentils and pasta with tomato sauce and crisp onions."},
     "ingredients": [["rice", 200], ["lentils", 200], ["pasta", 200], ["onion", 3], ["sauce", 300], ["garlic", 4], ["oil", 4], ["salt", 1.5], ["water", 800]],
@@ -40,7 +40,7 @@
     }
   },
   {
-    "id": "home-bread", "art": "homeBread", "category": "baking", "budget": 1, "servings": 8, "minutes": 110, "calories": 260,
+    "id": "home-bread", "art": "homeBread", "category": "eastern", "budget": 1, "servings": 8, "minutes": 110, "calories": 260,
     "name": {"ar": "خبز بيتي طري", "en": "Soft home bread"},
     "description": {"ar": "8 أرغفة بعجينة بسيطة تنفع للسندوتشات.", "en": "Eight soft loaves from a simple sandwich dough."},
     "ingredients": [["flour", 500], ["yeast", 2], ["sugar", 10], ["oil", 2], ["water", 325], ["salt", 1.5]],
@@ -50,7 +50,7 @@
     }
   },
   {
-    "id": "yogurt-cake", "art": "cake", "category": "baking", "budget": 2, "servings": 10, "minutes": 55, "calories": 300,
+    "id": "yogurt-cake", "art": "cake", "category": "westernSweets", "budget": 2, "servings": 10, "minutes": 55, "calories": 300,
     "name": {"ar": "كيكة الزبادي", "en": "Yogurt cake"},
     "description": {"ar": "كيكة هشة من غير مضرب كهربا.", "en": "A light cake you can mix by hand."},
     "ingredients": [["flour", 250], ["sugar", 200], ["egg", 3], ["yogurt", 200], ["oil", 8], ["bakingPowder", 2], ["vanilla", 1], ["salt", 0.25]],
@@ -60,7 +60,7 @@
     }
   },
   {
-    "id": "beef-potato", "art": "beefPotato", "category": "home", "budget": 3, "servings": 5, "minutes": 100, "calories": 510,
+    "id": "beef-potato", "art": "beefPotato", "category": "eastern", "budget": 3, "servings": 5, "minutes": 100, "calories": 510,
     "name": {"ar": "صينية بطاطس باللحمة", "en": "Beef and potato bake"},
     "description": {"ar": "صينية فرن للعزومات، بتتقدم مع أرز أبيض.", "en": "An oven bake for guests, good with plain rice."},
     "ingredients": [["beef", 500], ["potato", 6], ["tomato", 3], ["onion", 2], ["sauce", 200], ["garlic", 4], ["oil", 3], ["spices", 2], ["salt", 1.5], ["water", 400]],
@@ -70,7 +70,7 @@
     }
   },
   {
-    "id": "home-pizza", "art": "pizza", "category": "baking", "budget": 2, "servings": 4, "minutes": 90, "calories": 670,
+    "id": "home-pizza", "art": "pizza", "category": "western", "budget": 2, "servings": 4, "minutes": 90, "calories": 670,
     "name": {"ar": "بيتزا بيتي", "en": "Homemade pizza"},
     "description": {"ar": "عجينة طرية من جوه ومقرمشة من الأطراف.", "en": "Soft in the middle and crisp at the edges."},
     "ingredients": [["flour", 400], ["yeast", 1.5], ["sugar", 5], ["oil", 3], ["sauce", 150], ["cheese", 250], ["pepper", 1], ["water", 250], ["salt", 1]],
@@ -80,7 +80,7 @@
     }
   },
   {
-    "id": "molokhia-chicken", "art": "molokhia", "category": "home", "budget": 2, "servings": 4, "minutes": 60, "calories": 450,
+    "id": "molokhia-chicken", "art": "molokhia", "category": "eastern", "budget": 2, "servings": 4, "minutes": 60, "calories": 450,
     "name": {"ar": "ملوخية بالفراخ", "en": "Molokhia with chicken"},
     "description": {"ar": "ملوخية خضرا بشوربة الفراخ وتقلية توم.", "en": "Green molokhia in chicken broth with sizzled garlic."},
     "ingredients": [["chicken", 800], ["molokhia", 400], ["onion", 1], ["garlic", 8], ["butter", 30], ["spices", 1], ["salt", 1.5], ["water", 1200]],
@@ -90,7 +90,7 @@
     }
   },
   {
-    "id": "bechamel-pasta", "art": "bechamel", "category": "home", "budget": 3, "servings": 6, "minutes": 80, "calories": 800,
+    "id": "bechamel-pasta", "art": "bechamel", "category": "eastern", "budget": 3, "servings": 6, "minutes": 80, "calories": 800,
     "name": {"ar": "مكرونة بشاميل", "en": "Béchamel pasta bake"},
     "description": {"ar": "صينية العزومات: مكرونة ولحمة مفرومة ووش بشاميل محمّر.", "en": "The guest favourite: pasta, minced beef and a golden béchamel top."},
     "ingredients": [["pasta", 500], ["mincedBeef", 400], ["milk", 1000], ["flour", 75], ["butter", 75], ["cheese", 100], ["onion", 1], ["sauce", 100], ["egg", 1], ["oil", 1], ["spices", 1], ["salt", 1.5]],
@@ -100,7 +100,7 @@
     }
   },
   {
-    "id": "stuffed-zucchini", "art": "zucchini", "category": "home", "budget": 1, "servings": 4, "minutes": 75, "calories": 500,
+    "id": "stuffed-zucchini", "art": "zucchini", "category": "eastern", "budget": 1, "servings": 4, "minutes": 75, "calories": 500,
     "name": {"ar": "محشي كوسة", "en": "Stuffed zucchini"},
     "description": {"ar": "كوسة محشية أرز وخضرة، مستوية في صلصة طماطم.", "en": "Zucchini filled with rice and herbs, cooked in tomato sauce."},
     "ingredients": [["zucchini", 12], ["rice", 300], ["tomato", 2], ["onion", 2], ["parsley", 4], ["sauce", 200], ["garlic", 3], ["oil", 4], ["spices", 2], ["salt", 1.5], ["water", 500]],
@@ -110,7 +110,7 @@
     }
   },
   {
-    "id": "kofta-sauce", "art": "kofta", "category": "home", "budget": 2, "servings": 4, "minutes": 50, "calories": 440,
+    "id": "kofta-sauce", "art": "kofta", "category": "eastern", "budget": 2, "servings": 4, "minutes": 50, "calories": 440,
     "name": {"ar": "كفتة بالصلصة", "en": "Kofta in tomato sauce"},
     "description": {"ar": "صوابع كفتة طرية متسبكة في صلصة طماطم.", "en": "Tender beef kofta simmered in tomato sauce."},
     "ingredients": [["mincedBeef", 500], ["sauce", 400], ["onion", 2], ["parsley", 3], ["garlic", 3], ["oil", 2], ["spices", 2], ["salt", 1], ["water", 200]],
@@ -120,7 +120,7 @@
     }
   },
   {
-    "id": "okra-beef", "art": "okra", "category": "home", "budget": 3, "servings": 4, "minutes": 90, "calories": 490,
+    "id": "okra-beef", "art": "okra", "category": "eastern", "budget": 3, "servings": 4, "minutes": 90, "calories": 490,
     "name": {"ar": "بامية باللحمة", "en": "Okra and beef stew"},
     "description": {"ar": "طاجن بامية بلحمة طرية وليمون.", "en": "Okra stew with tender beef and lemon."},
     "ingredients": [["beef", 500], ["okra", 500], ["sauce", 300], ["onion", 1], ["garlic", 5], ["lemon", 1], ["oil", 3], ["spices", 1], ["salt", 1], ["water", 600]],
@@ -130,7 +130,7 @@
     }
   },
   {
-    "id": "lentil-soup", "art": "lentil", "category": "home", "budget": 1, "servings": 4, "minutes": 40, "calories": 335,
+    "id": "lentil-soup", "art": "lentil", "category": "eastern", "budget": 1, "servings": 4, "minutes": 40, "calories": 335,
     "name": {"ar": "شوربة عدس", "en": "Lentil soup"},
     "description": {"ar": "شوربة دافية وموفرة، بتتعمل في حلة واحدة.", "en": "A warm, low-cost soup made in one pot."},
     "ingredients": [["lentils", 250], ["onion", 1], ["carrot", 1], ["potato", 1], ["tomato", 1], ["garlic", 3], ["oil", 2], ["spices", 1.5], ["salt", 1], ["water", 1200]],
@@ -140,7 +140,7 @@
     }
   },
   {
-    "id": "ful-tomato", "art": "ful", "category": "fast", "budget": 1, "servings": 2, "minutes": 15, "calories": 390,
+    "id": "ful-tomato", "art": "ful", "category": "eastern", "budget": 1, "servings": 2, "minutes": 15, "calories": 390,
     "name": {"ar": "فول بالطماطم", "en": "Ful with tomatoes"},
     "description": {"ar": "فطار مصري مشبّع في ربع ساعة.", "en": "A filling Egyptian breakfast in 15 minutes."},
     "ingredients": [["ful", 400], ["tomato", 2], ["onion", 1], ["garlic", 2], ["lemon", 1], ["oil", 2], ["spices", 1], ["salt", 0.5]],
@@ -150,7 +150,7 @@
     }
   },
   {
-    "id": "cheese-eggs", "art": "eggs", "category": "fast", "budget": 1, "servings": 2, "minutes": 10, "calories": 345,
+    "id": "cheese-eggs", "art": "eggs", "category": "western", "budget": 1, "servings": 2, "minutes": 10, "calories": 345,
     "name": {"ar": "بيض بالجبنة", "en": "Cheese omelette"},
     "description": {"ar": "أومليت طري في 10 دقائق.", "en": "A soft omelette in 10 minutes."},
     "ingredients": [["egg", 4], ["cheese", 80], ["milk", 30], ["butter", 20], ["salt", 0.25]],
@@ -160,7 +160,7 @@
     }
   },
   {
-    "id": "tuna-salad", "art": "tuna", "category": "fast", "budget": 2, "servings": 2, "minutes": 10, "calories": 365,
+    "id": "tuna-salad", "art": "tuna", "category": "western", "budget": 2, "servings": 2, "minutes": 10, "calories": 365,
     "name": {"ar": "سلطة تونة", "en": "Tuna salad"},
     "description": {"ar": "وجبة خفيفة ومن غير بوتاجاز.", "en": "A light meal with no cooking."},
     "ingredients": [["tuna", 300], ["tomato", 2], ["cucumber", 2], ["pepper", 1], ["onion", 1], ["lemon", 1], ["oil", 2], ["salt", 0.25]],
@@ -170,7 +170,7 @@
     }
   },
   {
-    "id": "home-basbousa", "art": "basbousa", "category": "baking", "budget": 2, "servings": 12, "minutes": 60, "calories": 315,
+    "id": "home-basbousa", "art": "basbousa", "category": "easternSweets", "budget": 2, "servings": 12, "minutes": 60, "calories": 315,
     "name": {"ar": "بسبوسة", "en": "Basbousa"},
     "description": {"ar": "بسبوسة طرية بالشربات، على أصولها.", "en": "Soft semolina cake soaked in syrup."},
     "ingredients": [["semolina", 400], ["sugar", 350], ["yogurt", 200], ["butter", 120], ["lemon", 0.5], ["bakingPowder", 1.5], ["vanilla", 1], ["water", 200]],
@@ -180,7 +180,7 @@
     }
   },
   {
-    "id": "rice-pudding", "art": "ricepudding", "category": "baking", "budget": 1, "servings": 5, "minutes": 45, "calories": 325,
+    "id": "rice-pudding", "art": "ricepudding", "category": "easternSweets", "budget": 1, "servings": 5, "minutes": 45, "calories": 325,
     "name": {"ar": "أرز بلبن", "en": "Rice pudding"},
     "description": {"ar": "حلو بيتي كريمي من غير فرن.", "en": "A creamy home dessert with no oven."},
     "ingredients": [["rice", 150], ["milk", 1000], ["sugar", 120], ["vanilla", 1], ["water", 300]],
@@ -190,13 +190,153 @@
     }
   },
   {
-    "id": "pancakes", "art": "pancake", "category": "baking", "budget": 1, "servings": 4, "minutes": 25, "calories": 315,
+    "id": "pancakes", "art": "pancake", "category": "westernSweets", "budget": 1, "servings": 4, "minutes": 25, "calories": 315,
     "name": {"ar": "بان كيك", "en": "Pancakes"},
     "description": {"ar": "بان كيك هش لفطار الإجازة.", "en": "Fluffy pancakes for a slow morning."},
     "ingredients": [["flour", 200], ["milk", 250], ["egg", 1], ["sugar", 25], ["butter", 30], ["bakingPowder", 2], ["vanilla", 1], ["salt", 0.25]],
     "steps": {
       "ar": ["اخلط الدقيق والسكر والبيكنج بودر والملح.", "اخفق البيضة واللبن والفانيليا ونص الزبدة سايحة، وضيفهم على الدقيق وقلّب بسرعة.", "سيب الخليط يرتاح 5 دقائق.", "ادهن طاسة بباقي الزبدة، وصبّ نص مغرفة على نار متوسطة.", "اقلب البان كيك لما تظهر فقاقيع، وسيبه دقيقة على الوش التاني."],
       "en": ["Mix the flour, sugar, baking powder and salt.", "Whisk the egg, milk, vanilla and half the butter, melted. Stir into the flour briefly.", "Rest the batter for 5 minutes.", "Grease a pan with the remaining butter and pour in half a ladle on medium heat.", "Flip when bubbles appear and cook the other side for a minute."]
+    }
+  },
+  {
+    "id": "beef-fattah", "art": "fattah", "category": "eastern", "budget": 3, "servings": 6, "minutes": 110, "calories": 785,
+    "name": {"ar": "فتة باللحمة", "en": "Beef fattah"},
+    "description": {"ar": "عيش محمّص وأرز وصلصة بالخل والتوم.", "en": "Toasted bread, rice and a garlic vinegar tomato sauce."},
+    "ingredients": [["beef", 750], ["rice", 400], ["bread", 3], ["sauce", 300], ["onion", 1], ["garlic", 8], ["butter", 60], ["vinegar", 3], ["spices", 1], ["salt", 2], ["water", 1500]],
+    "steps": {
+      "ar": ["اسلق اللحمة مع البصلة والبهارات والملح حوالي 80 دقيقة لحد ما تطرى، وصفّي الشوربة.", "اطبخ الأرز بنص الزبدة و600 مل من الشوربة.", "قطّع العيش مربعات، وحمّصه في الفرن لحد ما يقرمش.", "شوّح التوم في باقي الزبدة، وضيف الخل وبعده الصلصة، وسيبها 10 دقائق.", "رص العيش واسقيه شوية شوربة، وبعده الأرز والصلصة واللحمة على الوش."],
+      "en": ["Simmer the beef with the onion, spices and salt for about 80 minutes until tender. Strain the broth.", "Cook the rice with half the butter and 600 ml of the broth.", "Cut the bread into squares and toast in the oven until crisp.", "Fry the garlic in the remaining butter, add the vinegar, then the sauce, and simmer for 10 minutes.", "Layer the bread with a little broth, then the rice, sauce and beef."]
+    }
+  },
+  {
+    "id": "hawawshi", "art": "hawawshi", "category": "eastern", "budget": 2, "servings": 4, "minutes": 45, "calories": 655,
+    "name": {"ar": "حواوشي", "en": "Hawawshi"},
+    "description": {"ar": "عيش بلدي مقرمش محشي لحمة متبلة.", "en": "Crisp flatbread stuffed with spiced beef."},
+    "ingredients": [["bread", 4], ["mincedBeef", 500], ["onion", 2], ["pepper", 1], ["parsley", 3], ["oil", 2], ["spices", 2], ["salt", 1]],
+    "steps": {
+      "ar": ["سخّن الفرن على 200 درجة.", "افرم البصل والفلفل واعصرهم من الماء، واخلطهم مع اللحمة والبقدونس والبهارات والملح.", "افتح العيش وافرد جواه طبقة رفيعة من الخليط.", "ادهن العيش بالزيت من برة، ورصّه في صينية.", "اخبزه 25 دقيقة واقلبه في النص، لحد ما اللحمة تستوي تمامًا والعيش يقرمش."],
+      "en": ["Heat the oven to 200°C.", "Mince the onion and pepper and squeeze dry. Mix with the beef, parsley, spices and salt.", "Open the bread and spread a thin layer of the mix inside.", "Brush the outside with oil and lay on a tray.", "Bake for 25 minutes, turning halfway, until the beef is cooked through and the bread is crisp."]
+    }
+  },
+  {
+    "id": "mesaka", "art": "moussaka", "category": "eastern", "budget": 2, "servings": 4, "minutes": 60, "calories": 460,
+    "name": {"ar": "مسقعة باللحمة المفرومة", "en": "Egyptian moussaka"},
+    "description": {"ar": "باذنجان وفلفل في صلصة بالتوم والخل.", "en": "Eggplant and pepper baked in a garlic tomato sauce."},
+    "ingredients": [["eggplant", 3], ["mincedBeef", 250], ["pepper", 2], ["onion", 1], ["sauce", 400], ["garlic", 5], ["vinegar", 1], ["oil", 6], ["spices", 1], ["salt", 1.5]],
+    "steps": {
+      "ar": ["قطّع الباذنجان والفلفل شرايح، وادهنهم بأغلب الزيت، وحمّرهم في فرن 220 درجة 25 دقيقة.", "شوّح البصل في باقي الزيت، وضيف اللحمة والبهارات لحد ما تستوي.", "ضيف التوم والخل دقيقة، وبعدها الصلصة والملح، وسيبهم 10 دقائق.", "رص الباذنجان والفلفل في صينية، وصبّ عليهم الصلصة باللحمة.", "ادخلها الفرن 15 دقيقة، وقدّمها دافية مع عيش."],
+      "en": ["Slice the eggplant and peppers, brush with most of the oil, and roast at 220°C for 25 minutes.", "Soften the onion in the remaining oil, then cook the beef with the spices until done.", "Add the garlic and vinegar for a minute, then the sauce and salt. Simmer for 10 minutes.", "Layer the eggplant and peppers in a tray and pour over the beef sauce.", "Bake for 15 minutes and serve warm with bread."]
+    }
+  },
+  {
+    "id": "taameya", "art": "taameya", "category": "eastern", "budget": 1, "servings": 4, "minutes": 40, "calories": 450,
+    "name": {"ar": "طعمية", "en": "Taameya"},
+    "description": {"ar": "مقرمشة من برة وخضرا من جوه. الفول بيتنقع من بالليل.", "en": "Crisp outside and green inside. Soak the beans overnight."},
+    "ingredients": [["driedFava", 300], ["onion", 1], ["garlic", 5], ["parsley", 8], ["spices", 2], ["bakingPowder", 1], ["salt", 1.5], ["oil", 16]],
+    "steps": {
+      "ar": ["انقع الفول المدشوش في ماء بارد في التلاجة 12 ساعة، وصفّيه كويس.", "افرمه مع البصل والتوم والبقدونس والبهارات والملح لحد ما يبقى عجينة.", "ضيف البيكنج بودر، وسيب العجينة ترتاح 10 دقائق.", "سخّن الزيت في طاسة، وشكّل أقراص صغيرة.", "حمّرها على نار متوسطة من 3 إلى 4 دقائق من كل ناحية، وصفّيها من الزيت."],
+      "en": ["Soak the split beans in cold water in the fridge for 12 hours, then drain well.", "Grind with the onion, garlic, parsley, spices and salt to a paste.", "Mix in the baking powder and rest for 10 minutes.", "Heat the oil in a pan and shape small patties.", "Fry on medium heat for 3 to 4 minutes a side, then drain."]
+    }
+  },
+  {
+    "id": "beef-burger", "art": "burger", "category": "western", "budget": 2, "servings": 4, "minutes": 30, "calories": 635,
+    "name": {"ar": "برجر لحمة بالجبنة", "en": "Beef cheeseburger"},
+    "description": {"ar": "برجر بيتي بلحمة طازة وجبنة سايحة.", "en": "A homemade burger with fresh beef and melted cheese."},
+    "ingredients": [["mincedBeef", 600], ["burgerBun", 4], ["cheese", 80], ["tomato", 1], ["onion", 1], ["lettuce", 1], ["oil", 1], ["spices", 0.5], ["salt", 1]],
+    "steps": {
+      "ar": ["قسّم اللحمة 4 أقراص أعرض شوية من العيش، ورش الملح والبهارات قبل الطبخ على طول.", "سخّن الطاسة بالزيت على نار عالية.", "اطبخ البرجر من 4 إلى 5 دقائق من كل ناحية لحد ما يستوي من جوه.", "حط الجبنة آخر دقيقة وغطّي الطاسة.", "حمّص العيش، وركّب الخس والطماطم والبصل والبرجر."],
+      "en": ["Shape the beef into 4 patties a little wider than the buns. Season just before cooking.", "Heat the oil in a pan on high.", "Cook the patties for 4 to 5 minutes a side until cooked through.", "Add the cheese for the last minute and cover.", "Toast the buns and build with lettuce, tomato, onion and the patty."]
+    }
+  },
+  {
+    "id": "lasagna", "art": "lasagna", "category": "western", "budget": 3, "servings": 6, "minutes": 90, "calories": 685,
+    "name": {"ar": "لازانيا", "en": "Lasagna"},
+    "description": {"ar": "طبقات لحمة وصلصة بيضا وجبنة محمّرة.", "en": "Layers of beef, white sauce and golden cheese."},
+    "ingredients": [["lasagnaSheets", 250], ["mincedBeef", 500], ["sauce", 500], ["onion", 1], ["garlic", 3], ["milk", 750], ["flour", 50], ["butter", 50], ["cheese", 200], ["oil", 1], ["spices", 1], ["salt", 1.5]],
+    "steps": {
+      "ar": ["شوّح البصل والتوم في الزيت، وضيف اللحمة لحد ما تستوي.", "ضيف الصلصة والبهارات والملح، وسيبها 20 دقيقة على نار هادية.", "دوّب الزبدة وقلّب فيها الدقيق دقيقتين، وضيف اللبن بالتدريج لحد ما يتقل.", "رص في الصينية: صلصة لحمة، وشرايح لازانيا، وصلصة بيضا، وكرّر الطبقات.", "رش الجبنة على الوش، وادخلها فرن 190 درجة 40 دقيقة.", "سيبها ترتاح 15 دقيقة قبل التقطيع."],
+      "en": ["Cook the onion and garlic in the oil, then add the beef until done.", "Add the sauce, spices and salt and simmer for 20 minutes.", "Melt the butter, stir in the flour for 2 minutes, then add the milk gradually until thick.", "Layer beef sauce, lasagna sheets and white sauce in a tray, and repeat.", "Top with the cheese and bake at 190°C for 40 minutes.", "Rest for 15 minutes before slicing."]
+    }
+  },
+  {
+    "id": "chicken-alfredo", "art": "alfredo", "category": "western", "budget": 3, "servings": 4, "minutes": 30, "calories": 755,
+    "name": {"ar": "باستا ألفريدو بالدجاج", "en": "Chicken Alfredo pasta"},
+    "description": {"ar": "مكرونة بصوص كريمي جاهزة في نص ساعة.", "en": "Creamy pasta ready in half an hour."},
+    "ingredients": [["pasta", 400], ["chicken", 400], ["cream", 300], ["cheese", 80], ["butter", 30], ["garlic", 3], ["salt", 1]],
+    "steps": {
+      "ar": ["اسلق المكرونة، وسيب كوباية من ماء السلق.", "قطّع صدور الدجاج شرايح، وحمّرها في الزبدة لحد ما تستوي تمامًا، وارفعها.", "في نفس الطاسة شوّح التوم نص دقيقة، وضيف الكريمة والملح 3 دقائق.", "ضيف الجبنة وقلّب لحد ما تسيح.", "قلّب المكرونة والدجاج في الصوص، وخفّفه بماء السلق."],
+      "en": ["Boil the pasta and keep a cup of the water.", "Slice the chicken breast, cook in the butter until done through, and lift out.", "In the same pan cook the garlic for 30 seconds, then add the cream and salt for 3 minutes.", "Stir in the cheese until melted.", "Toss the pasta and chicken in the sauce, loosening with pasta water."]
+    }
+  },
+  {
+    "id": "mushroom-soup", "art": "mushroomSoup", "category": "western", "budget": 2, "servings": 4, "minutes": 35, "calories": 260,
+    "name": {"ar": "شوربة مشروم بالكريمة", "en": "Creamy mushroom soup"},
+    "description": {"ar": "شوربة كريمي دافية للمقبلات.", "en": "A warm, creamy starter."},
+    "ingredients": [["mushroom", 400], ["onion", 1], ["garlic", 2], ["butter", 40], ["flour", 30], ["milk", 500], ["cream", 100], ["salt", 1], ["water", 400]],
+    "steps": {
+      "ar": ["قطّع المشروم شرايح، وشوّحه في الزبدة على نار عالية 6 دقائق.", "ضيف البصل والتوم 4 دقائق.", "رش الدقيق وقلّب دقيقة.", "ضيف الماء واللبن بالتدريج مع التقليب، وسيبهم 15 دقيقة على نار هادية.", "اضرب نص الشوربة في الخلاط ورجّعها، وضيف الكريمة والملح."],
+      "en": ["Slice the mushrooms and cook in the butter on high heat for 6 minutes.", "Add the onion and garlic for 4 minutes.", "Stir in the flour for a minute.", "Add the water and milk gradually, stirring, and simmer for 15 minutes.", "Blend half the soup, return it, and stir in the cream and salt."]
+    }
+  },
+  {
+    "id": "cream-kunafa", "art": "kunafa", "category": "easternSweets", "budget": 3, "servings": 10, "minutes": 60, "calories": 490,
+    "name": {"ar": "كنافة بالكريمة", "en": "Cream kunafa"},
+    "description": {"ar": "كنافة مقرمشة محشية كريمة، بالشربات.", "en": "Crisp shredded pastry with a cream filling and syrup."},
+    "ingredients": [["kunafaDough", 500], ["butter", 200], ["milk", 500], ["cream", 200], ["starch", 4], ["sugar", 300], ["lemon", 0.5], ["vanilla", 1], ["water", 150]],
+    "steps": {
+      "ar": ["اعمل الشربات: اغلي 260 جم سكر مع الماء 8 دقائق، وضيف الليمون وسيبه يبرد.", "دوّب النشا وباقي السكر في اللبن البارد، وقلّبه على النار لحد ما يتقل، وضيف الكريمة والفانيليا وسيبه يبرد.", "فكّك الكنافة وافركها بالزبدة السايحة.", "اكبس نصها في صينية، وافرد الحشو، وغطّيه بالباقي.", "اخبزها على 190 درجة من 30 إلى 35 دقيقة لحد ما تتحمر.", "اسقيها بالشربات وهي سخنة. الباقي منها يتشال في التلاجة."],
+      "en": ["For the syrup, boil 260 g of the sugar with the water for 8 minutes. Add the lemon and cool.", "Dissolve the starch and remaining sugar in the cold milk and stir on the heat until thick. Add the cream and vanilla and cool.", "Loosen the pastry and rub in the melted butter.", "Press half into a tray, spread the filling, and cover with the rest.", "Bake at 190°C for 30 to 35 minutes until golden.", "Pour over the syrup while hot. Keep leftovers in the fridge."]
+    }
+  },
+  {
+    "id": "nut-qatayef", "art": "qatayef", "category": "easternSweets", "budget": 2, "servings": 6, "minutes": 40, "calories": 520,
+    "name": {"ar": "قطايف بالمكسرات", "en": "Nut qatayef"},
+    "description": {"ar": "حلو رمضان، محشي مكسرات وقرفة.", "en": "A Ramadan sweet filled with nuts and cinnamon."},
+    "ingredients": [["qatayefDough", 12], ["nuts", 150], ["sugar", 230], ["cinnamon", 1], ["oil", 8], ["lemon", 0.5], ["water", 100]],
+    "steps": {
+      "ar": ["اعمل الشربات: اغلي 200 جم سكر مع الماء 7 دقائق، وضيف الليمون وسيبه يبرد.", "اخلط المكسرات المجروشة مع القرفة وباقي السكر.", "حط ملعقة حشو في كل قطايفة، واقفل الأطراف كويس بصوابعك.", "حمّرها في الزيت على نار متوسطة لحد ما تبقى دهبي من الناحيتين.", "صفّيها من الزيت، وحطها في الشربات البارد دقيقة."],
+      "en": ["For the syrup, boil 200 g of the sugar with the water for 7 minutes. Add the lemon and cool.", "Mix the crushed nuts with the cinnamon and remaining sugar.", "Put a spoon of filling in each round and pinch the edges shut.", "Fry in the oil on medium heat until golden on both sides.", "Drain, then dip in the cool syrup for a minute."]
+    }
+  },
+  {
+    "id": "umm-ali", "art": "ummAli", "category": "easternSweets", "budget": 2, "servings": 8, "minutes": 45, "calories": 525,
+    "name": {"ar": "أم علي", "en": "Umm Ali"},
+    "description": {"ar": "عجينة مورقة بلبن سخن ومكسرات ووش محمّر.", "en": "Flaky pastry in hot milk with nuts and a golden top."},
+    "ingredients": [["puffPastry", 400], ["milk", 1000], ["sugar", 100], ["nuts", 100], ["cream", 200], ["vanilla", 1]],
+    "steps": {
+      "ar": ["اخبز الباف باستري على 200 درجة 20 دقيقة لحد ما ينفش ويتحمر، وكسّره.", "سخّن اللبن مع السكر والفانيليا لحد قبل الغليان.", "حط العجينة والمكسرات في طاجن، وصبّ عليهم اللبن، وسيبهم 5 دقائق.", "وزّع الكريمة على الوش.", "ادخلها فرن 220 درجة من 10 إلى 15 دقيقة لحد ما الوش يتحمر."],
+      "en": ["Bake the puff pastry at 200°C for 20 minutes until puffed and golden, then break it up.", "Heat the milk with the sugar and vanilla to just below a boil.", "Put the pastry and nuts in a dish, pour over the milk, and leave for 5 minutes.", "Spread the cream on top.", "Bake at 220°C for 10 to 15 minutes until golden."]
+    }
+  },
+  {
+    "id": "brownies", "art": "brownies", "category": "westernSweets", "budget": 2, "servings": 12, "minutes": 45, "calories": 300,
+    "name": {"ar": "براونيز", "en": "Brownies"},
+    "description": {"ar": "طرية من جوه ووشها مقرمش.", "en": "Fudgy inside with a crackly top."},
+    "ingredients": [["chocolate", 200], ["butter", 150], ["sugar", 200], ["egg", 3], ["flour", 100], ["cocoa", 30], ["vanilla", 1], ["salt", 0.25]],
+    "steps": {
+      "ar": ["سخّن الفرن على 175 درجة، وافرش صينية بورق زبدة.", "دوّب الشوكولاتة مع الزبدة، وسيبهم يدفوا.", "اخفق البيض والسكر والفانيليا 3 دقائق، وضيف الشوكولاتة.", "انخل الدقيق والكاكاو والملح، وقلّب على قد ما يختلطوا.", "اخبزها من 22 إلى 25 دقيقة، وسيبها تبرد قبل التقطيع."],
+      "en": ["Heat the oven to 175°C and line a tin.", "Melt the chocolate with the butter and let it cool a little.", "Whisk the eggs, sugar and vanilla for 3 minutes, then add the chocolate.", "Sift in the flour, cocoa and salt and mix until just combined.", "Bake for 22 to 25 minutes and cool before slicing."]
+    }
+  },
+  {
+    "id": "cheesecake", "art": "cheesecake", "category": "westernSweets", "budget": 3, "servings": 10, "minutes": 75, "calories": 475,
+    "name": {"ar": "تشيز كيك", "en": "Baked cheesecake"},
+    "description": {"ar": "تشيز كيك مخبوز على قاعدة بسكويت. محتاج 4 ساعات تلاجة.", "en": "Baked on a biscuit base. Needs 4 hours in the fridge."},
+    "ingredients": [["biscuits", 200], ["butter", 100], ["creamCheese", 600], ["sugar", 150], ["egg", 3], ["cream", 150], ["lemon", 0.5], ["vanilla", 1]],
+    "steps": {
+      "ar": ["اطحن البسكويت واخلطه بالزبدة السايحة، واكبسه في قالب، وشيله في التلاجة.", "سخّن الفرن على 160 درجة.", "اخفق الجبنة والسكر لحد ما ينعموا، وضيف الكريمة والليمون والفانيليا.", "ضيف البيض واحدة واحدة على سرعة هادية، وصبّ الخليط على القاعدة.", "اخبزه من 45 إلى 50 دقيقة لحد ما الأطراف تتماسك والنص يتهز شوية.", "سيبه يبرد، وبعدها 4 ساعات في التلاجة."],
+      "en": ["Crush the biscuits, mix with the melted butter, press into a tin and chill.", "Heat the oven to 160°C.", "Beat the cream cheese and sugar until smooth, then add the cream, lemon and vanilla.", "Add the eggs one at a time on low speed and pour over the base.", "Bake for 45 to 50 minutes until the edges are set and the middle wobbles slightly.", "Cool, then chill for 4 hours."]
+    }
+  },
+  {
+    "id": "choc-chip-cookies", "art": "cookies", "category": "westernSweets", "budget": 2, "servings": 16, "minutes": 35, "calories": 220,
+    "name": {"ar": "كوكيز بالشوكولاتة", "en": "Chocolate chip cookies"},
+    "description": {"ar": "مقرمشة من الأطراف وطرية من النص.", "en": "Crisp edges and a soft middle."},
+    "ingredients": [["flour", 250], ["butter", 150], ["sugar", 170], ["egg", 1], ["chocolate", 150], ["bakingPowder", 1], ["vanilla", 1], ["salt", 0.25]],
+    "steps": {
+      "ar": ["سخّن الفرن على 180 درجة.", "اخفق الزبدة الطرية مع السكر، وضيف البيضة والفانيليا.", "ضيف الدقيق والبيكنج بودر والملح، وبعدها الشوكولاتة المقطعة.", "كوّر 16 قطعة، وسيب مسافة بينهم في الصينية.", "اخبزها من 11 إلى 13 دقيقة، وسيبها 5 دقائق في الصينية تتماسك."],
+      "en": ["Heat the oven to 180°C.", "Beat the soft butter with the sugar, then add the egg and vanilla.", "Mix in the flour, baking powder and salt, then the chopped chocolate.", "Roll 16 balls and space them on a tray.", "Bake for 11 to 13 minutes and leave on the tray for 5 minutes to set."]
     }
   }
 ]

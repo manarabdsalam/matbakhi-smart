@@ -9,14 +9,18 @@ import { Input } from '@/components/ui/input'
 import { recipeMatches, recipes } from '@/lib/kitchen'
 import { useFavorites, useLanguage } from '@/state/contexts'
 
-// كل الوصفات: أول طبق كبير وآخر طبق عريض. ومع الفلتر: أول كام طبق بيبقوا عراض عشان آخر صف يقفل من غير فراغ
+// كل الوصفات: أول طبق كبير، وآخر كام طبق عراض. ومع الفلتر: أول كام طبق عراض. الهدف إن آخر صف يقفل من غير فراغ
 function tileSize(index, count) {
   if (count === recipes.length) {
     if (index === 0) return 'sm:col-span-2 lg:row-span-2'
-    return index === count - 1 && 'sm:col-span-2'
+    const wide = (4 - ((count + 3) % 4)) % 4
+    return cn(index === count - 1 && count % 2 === 0 && 'sm:col-span-2', index >= count - wide ? 'lg:col-span-2' : 'lg:col-span-1')
   }
   return cn(index === 0 && count % 2 === 1 && 'sm:col-span-2', index < (4 - (count % 4)) % 4 ? 'lg:col-span-2' : 'lg:col-span-1')
 }
+
+const inCategory = (recipe, category) =>
+  category === 'all' || (category === 'quick' ? recipe.minutes <= 30 : recipe.category === category)
 
 export function RecipesPage() {
   const { t, text } = useLanguage()
@@ -24,7 +28,7 @@ export function RecipesPage() {
   const [category, setCategory] = useState('all')
   const [query, setQuery] = useState('')
   const saved = recipes.filter((r) => favorites.ids.includes(r.id))
-  const shown = (category === 'saved' ? saved : recipes.filter((r) => category === 'all' || r.category === category))
+  const shown = (category === 'saved' ? saved : recipes.filter((r) => inCategory(r, category)))
     .filter((r) => recipeMatches(r, query))
   const options = [
     ...Object.entries(t.recipes.categories).map(([value, label]) => ({ value, label })),
