@@ -1,0 +1,26 @@
+{
+  "lose": [
+    { "slot": "breakfast", "time": "08:00", "calories": 320, "name": { "ar": "بيضتين مسلوقين وفول بالليمون ونص رغيف بلدي", "en": "Two boiled eggs, fava beans with lemon, half a baladi loaf" } },
+    { "slot": "lunch", "time": "14:00", "calories": 480, "name": { "ar": "صدر دجاج مشوي وسلطة كبيرة و5 ملاعق أرز", "en": "Grilled chicken breast, large salad, 5 spoons of rice" } },
+    { "slot": "snack", "time": "17:00", "calories": 150, "name": { "ar": "ثمرة فاكهة وشاي أخضر من غير سكر", "en": "A piece of fruit and unsweetened green tea" } },
+    { "slot": "dinner", "time": "20:00", "calories": 450, "name": { "ar": "تونة مصفاة مع خضار وشريحتين توست أسمر", "en": "Drained tuna with vegetables and two slices of brown toast" } }
+  ],
+  "energy": [
+    { "slot": "breakfast", "time": "07:30", "calories": 520, "name": { "ar": "شوفان باللبن والموز والمكسرات", "en": "Oats with milk, banana and nuts" } },
+    { "slot": "lunch", "time": "13:30", "calories": 730, "name": { "ar": "طبق كشري مع سلطة خضرا", "en": "A plate of koshari with green salad" } },
+    { "slot": "snack", "time": "17:00", "calories": 280, "name": { "ar": "3 تمرات وحفنة لوز وعصير برتقال طازة", "en": "3 dates, a handful of almonds and fresh orange juice" } },
+    { "slot": "dinner", "time": "20:30", "calories": 570, "name": { "ar": "مكرونة بالصلصة والجبنة", "en": "Pasta with tomato and cheese" } }
+  ],
+  "light": [
+    { "slot": "breakfast", "time": "08:30", "calories": 300, "name": { "ar": "زبادي بالفاكهة وملعقة عسل", "en": "Yogurt with fruit and a spoon of honey" } },
+    { "slot": "lunch", "time": "14:00", "calories": 520, "name": { "ar": "شوربة عدس مع عيش محمص وسلطة", "en": "Lentil soup with toasted bread and salad" } },
+    { "slot": "snack", "time": "17:30", "calories": 130, "name": { "ar": "خيار وجزر مع حمص", "en": "Cucumber and carrot sticks with hummus" } },
+    { "slot": "dinner", "time": "19:30", "calories": 350, "name": { "ar": "شكشوكة مع خضار", "en": "Shakshuka with vegetables" } }
+  ],
+  "protein": [
+    { "slot": "breakfast", "time": "08:00", "calories": 480, "name": { "ar": "أومليت 3 بيضات بالجبنة وتوست أسمر", "en": "Three-egg cheese omelette with brown toast" } },
+    { "slot": "lunch", "time": "14:00", "calories": 690, "name": { "ar": "أرز بالدجاج والبهارات مع سلطة", "en": "Spiced chicken and rice with salad" } },
+    { "slot": "snack", "time": "17:00", "calories": 250, "name": { "ar": "زبادي يوناني مع زبدة فول سوداني", "en": "Greek yogurt with peanut butter" } },
+    { "slot": "dinner", "time": "20:30", "calories": 540, "name": { "ar": "لحمة مشوية مع عدس وخضار سوتيه", "en": "Grilled beef with lentils and sautéed vegetables" } }
+  ]
+}

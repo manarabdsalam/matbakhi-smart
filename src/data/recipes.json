@@ -1,0 +1,202 @@
+[
+  {
+    "id": "chicken-rice", "art": "chickenRice", "category": "home", "budget": 2, "servings": 4, "minutes": 60, "calories": 690,
+    "name": {"ar": "أرز بالدجاج والبهارات", "en": "Spiced chicken and rice"},
+    "description": {"ar": "حلة واحدة بتكفي العيلة، والأرز بيتسوى في مرقة الدجاج.", "en": "A one-pot family meal with rice cooked in the chicken broth."},
+    "ingredients": [["chicken", 600], ["rice", 400], ["onion", 2], ["tomato", 2], ["garlic", 3], ["oil", 3], ["spices", 2], ["salt", 1.5], ["water", 700]],
+    "steps": {
+      "ar": ["سخّن الزيت وشوّح البصل لحد ما يدبل، وبعدها ضيف الثوم والبهارات.", "ضيف الدجاج وقلّبه لحد ما لونه يتغير من كل ناحية.", "ضيف الطماطم المقطعة والماء والملح، وسيبه يغلي 20 دقيقة.", "ضيف الأرز المغسول، وغطّي الحلة على نار هادية 20 دقيقة.", "اتأكد إن الدجاج استوى تمامًا، وسيبه يرتاح 5 دقائق قبل التقديم."],
+      "en": ["Heat the oil and soften the onion, then add the garlic and spices.", "Add the chicken and turn it until browned on all sides.", "Add chopped tomato, water and salt. Simmer for 20 minutes.", "Add the rinsed rice, cover, and cook on low heat for 20 minutes.", "Check the chicken is cooked through and rest for 5 minutes before serving."]
+    }
+  },
+  {
+    "id": "shakshuka", "art": "shakshuka", "category": "fast", "budget": 1, "servings": 2, "minutes": 20, "calories": 350,
+    "name": {"ar": "شكشوكة", "en": "Shakshuka"},
+    "description": {"ar": "بيض على صلصة طماطم وفلفل، جاهزة في تلت ساعة.", "en": "Eggs poached in tomato and pepper sauce, ready in 20 minutes."},
+    "ingredients": [["egg", 4], ["tomato", 4], ["onion", 1], ["pepper", 1], ["garlic", 2], ["oil", 2], ["salt", 0.5]],
+    "steps": {
+      "ar": ["شوّح البصل والفلفل في الزيت 5 دقائق.", "ضيف الثوم والطماطم المقطعة والملح، وسيبهم يتسبكوا 8 دقائق.", "اعمل فتحات في الصلصة واكسر البيض فيها.", "غطّي الطاسة على نار هادية 5 دقائق لحد ما البيض يستوي."],
+      "en": ["Cook the onion and pepper in the oil for 5 minutes.", "Add garlic, chopped tomato and salt. Simmer for 8 minutes.", "Make wells in the sauce and crack in the eggs.", "Cover and cook on low heat for 5 minutes until the eggs set."]
+    }
+  },
+  {
+    "id": "red-pasta", "art": "pasta", "category": "fast", "budget": 1, "servings": 4, "minutes": 25, "calories": 560,
+    "name": {"ar": "مكرونة بالصلصة والجبنة", "en": "Pasta with tomato and cheese"},
+    "description": {"ar": "أكلة سريعة بمكونات موجودة في أغلب البيوت.", "en": "A quick dinner from things most kitchens already have."},
+    "ingredients": [["pasta", 400], ["sauce", 400], ["cheese", 80], ["garlic", 3], ["oil", 2], ["salt", 1]],
+    "steps": {
+      "ar": ["اسلق المكرونة في ماء مملح، وسيب نص كوب من ماء السلق.", "شوّح الثوم في الزيت نص دقيقة.", "ضيف الصلصة والملح، وسيبها 10 دقائق على نار هادية.", "قلّب المكرونة مع الصلصة وشوية من ماء السلق، ورش الجبنة على الوش."],
+      "en": ["Boil the pasta in salted water and keep half a cup of the water.", "Cook the garlic in the oil for 30 seconds.", "Add the sauce and salt. Simmer for 10 minutes.", "Toss the pasta with the sauce and a little pasta water, then top with cheese."]
+    }
+  },
+  {
+    "id": "koshari", "art": "koshari", "category": "home", "budget": 1, "servings": 4, "minutes": 70, "calories": 730,
+    "name": {"ar": "كشري", "en": "Koshari"},
+    "description": {"ar": "أرز وعدس ومكرونة مع صلصة وبصل مقرمش.", "en": "Rice, lentils and pasta with tomato sauce and crisp onions."},
+    "ingredients": [["rice", 200], ["lentils", 200], ["pasta", 200], ["onion", 3], ["sauce", 300], ["garlic", 4], ["oil", 4], ["salt", 1.5], ["water", 800]],
+    "steps": {
+      "ar": ["حمّر البصل المقطع شرايح في الزيت لحد ما يقرمش، وارفعه.", "اسلق العدس 15 دقيقة لحد نص سوا.", "ضيف الأرز والملح وشوية من زيت البصل، وغطّيهم 20 دقيقة.", "اسلق المكرونة لوحدها وصفّيها.", "شوّح الثوم وضيف الصلصة وسيبها 10 دقائق.", "رص الأرز بالعدس، وبعده المكرونة والصلصة والبصل."],
+      "en": ["Fry the sliced onions in the oil until crisp, then lift them out.", "Boil the lentils for 15 minutes until half cooked.", "Add the rice, salt and a little onion oil. Cover for 20 minutes.", "Boil and drain the pasta separately.", "Cook the garlic, add the sauce and simmer for 10 minutes.", "Layer the rice and lentils, pasta, sauce and onions."]
+    }
+  },
+  {
+    "id": "home-bread", "art": "homeBread", "category": "baking", "budget": 1, "servings": 8, "minutes": 110, "calories": 260,
+    "name": {"ar": "خبز بيتي طري", "en": "Soft home bread"},
+    "description": {"ar": "8 أرغفة بعجينة بسيطة تنفع للسندوتشات.", "en": "Eight soft loaves from a simple sandwich dough."},
+    "ingredients": [["flour", 500], ["yeast", 2], ["sugar", 10], ["oil", 2], ["water", 325], ["salt", 1.5]],
+    "steps": {
+      "ar": ["اخلط الدقيق والخميرة والسكر، وبعدها ضيف الملح.", "ضيف الماء الدافي والزيت، واعجن 10 دقائق لحد ما العجينة تنعم.", "غطّيها ساعة لحد ما حجمها يتضاعف.", "قسّمها 8 قطع وافردها، وسيبها ترتاح 15 دقيقة.", "اخبزها على 220 درجة من 10 إلى 12 دقيقة."],
+      "en": ["Mix the flour, yeast and sugar, then add the salt.", "Add warm water and oil. Knead for 10 minutes until smooth.", "Cover for an hour until doubled.", "Divide into 8, flatten, and rest for 15 minutes.", "Bake at 220°C for 10 to 12 minutes."]
+    }
+  },
+  {
+    "id": "yogurt-cake", "art": "cake", "category": "baking", "budget": 2, "servings": 10, "minutes": 55, "calories": 300,
+    "name": {"ar": "كيكة الزبادي", "en": "Yogurt cake"},
+    "description": {"ar": "كيكة هشة من غير مضرب كهربا.", "en": "A light cake you can mix by hand."},
+    "ingredients": [["flour", 250], ["sugar", 200], ["egg", 3], ["yogurt", 200], ["oil", 8], ["bakingPowder", 2], ["vanilla", 1], ["salt", 0.25]],
+    "steps": {
+      "ar": ["سخّن الفرن على 175 درجة، وادهن الصينية.", "اخفق البيض والسكر والفانيليا، وبعدها ضيف الزبادي والزيت.", "انخل الدقيق والبيكنج بودر والملح، وقلّبهم على قد ما يختلطوا.", "اخبزها من 35 إلى 40 دقيقة لحد ما عود الخشب يطلع نضيف."],
+      "en": ["Heat the oven to 175°C and grease a tin.", "Whisk the eggs, sugar and vanilla, then add the yogurt and oil.", "Sift in the flour, baking powder and salt. Mix until just combined.", "Bake for 35 to 40 minutes until a skewer comes out clean."]
+    }
+  },
+  {
+    "id": "beef-potato", "art": "beefPotato", "category": "home", "budget": 3, "servings": 5, "minutes": 100, "calories": 510,
+    "name": {"ar": "صينية بطاطس باللحمة", "en": "Beef and potato bake"},
+    "description": {"ar": "صينية فرن للعزومات، بتتقدم مع أرز أبيض.", "en": "An oven bake for guests, good with plain rice."},
+    "ingredients": [["beef", 500], ["potato", 6], ["tomato", 3], ["onion", 2], ["sauce", 200], ["garlic", 4], ["oil", 3], ["spices", 2], ["salt", 1.5], ["water", 400]],
+    "steps": {
+      "ar": ["حمّر اللحمة في الزيت، وبعدها ضيف نص البصل والبهارات.", "ضيف الماء وسيب اللحمة 40 دقيقة لحد ما تقرب تستوي.", "رص البطاطس والطماطم وباقي البصل واللحمة في الصينية.", "اخلط الصلصة والثوم والملح مع المرقة، وصبّهم على الوش.", "غطّي الصينية وادخلها فرن 200 درجة 40 دقيقة، واكشفها آخر 10 دقائق."],
+      "en": ["Brown the beef in the oil, then add half the onion and the spices.", "Add the water and simmer for 40 minutes until nearly tender.", "Layer the potato, tomato, remaining onion and beef in a tray.", "Mix the sauce, garlic and salt with the broth and pour over.", "Cover and bake at 200°C for 40 minutes, uncovered for the last 10."]
+    }
+  },
+  {
+    "id": "home-pizza", "art": "pizza", "category": "baking", "budget": 2, "servings": 4, "minutes": 90, "calories": 670,
+    "name": {"ar": "بيتزا بيتي", "en": "Homemade pizza"},
+    "description": {"ar": "عجينة طرية من جوه ومقرمشة من الأطراف.", "en": "Soft in the middle and crisp at the edges."},
+    "ingredients": [["flour", 400], ["yeast", 1.5], ["sugar", 5], ["oil", 3], ["sauce", 150], ["cheese", 250], ["pepper", 1], ["water", 250], ["salt", 1]],
+    "steps": {
+      "ar": ["اعجن الدقيق والخميرة والسكر والملح مع الماء وملعقتين زيت 8 دقائق.", "غطّي العجينة ساعة لحد ما تخمر.", "سخّن الفرن على أعلى حرارة، وافرد العجينة في صينية مدهونة بباقي الزيت.", "وزّع الصلصة والجبنة والفلفل.", "اخبزها من 12 إلى 15 دقيقة لحد ما الأطراف تتحمر."],
+      "en": ["Knead the flour, yeast, sugar and salt with the water and 2 tbsp oil for 8 minutes.", "Cover for an hour until risen.", "Heat the oven to its highest setting. Stretch the dough in a tray greased with the remaining oil.", "Add the sauce, cheese and pepper.", "Bake for 12 to 15 minutes until the edges are golden."]
+    }
+  },
+  {
+    "id": "molokhia-chicken", "art": "molokhia", "category": "home", "budget": 2, "servings": 4, "minutes": 60, "calories": 450,
+    "name": {"ar": "ملوخية بالفراخ", "en": "Molokhia with chicken"},
+    "description": {"ar": "ملوخية خضرا بشوربة الفراخ وتقلية توم.", "en": "Green molokhia in chicken broth with sizzled garlic."},
+    "ingredients": [["chicken", 800], ["molokhia", 400], ["onion", 1], ["garlic", 8], ["butter", 30], ["spices", 1], ["salt", 1.5], ["water", 1200]],
+    "steps": {
+      "ar": ["اسلق الفراخ مع البصلة والملح 40 دقيقة لحد ما تستوي تمامًا، وشيل الريم من على الوش.", "ارفع الفراخ وصفّي الشوربة، وسخّن منها حوالي 3 كوبايات.", "ضيف الملوخية وقلّبها على نار هادية لحد ما تسخن، ومن غير ما تغلي جامد.", "حمّر التوم المهروس في الزبدة مع البهارات لحد ما يبقى دهبي.", "ضيف التقلية على الملوخية، وقدّمها مع الفراخ وأرز أبيض."],
+      "en": ["Boil the chicken with the onion and salt for 40 minutes until cooked through, skimming the foam.", "Lift out the chicken, strain the broth, and heat about 3 cups of it.", "Add the molokhia and stir on low heat until hot, without a hard boil.", "Fry the crushed garlic in the butter with the spices until golden.", "Stir the garlic into the molokhia. Serve with the chicken and plain rice."]
+    }
+  },
+  {
+    "id": "bechamel-pasta", "art": "bechamel", "category": "home", "budget": 3, "servings": 6, "minutes": 80, "calories": 800,
+    "name": {"ar": "مكرونة بشاميل", "en": "Béchamel pasta bake"},
+    "description": {"ar": "صينية العزومات: مكرونة ولحمة مفرومة ووش بشاميل محمّر.", "en": "The guest favourite: pasta, minced beef and a golden béchamel top."},
+    "ingredients": [["pasta", 500], ["mincedBeef", 400], ["milk", 1000], ["flour", 75], ["butter", 75], ["cheese", 100], ["onion", 1], ["sauce", 100], ["egg", 1], ["oil", 1], ["spices", 1], ["salt", 1.5]],
+    "steps": {
+      "ar": ["اسلق المكرونة في ماء مملح وصفّيها قبل ما تستوي بدقيقتين.", "شوّح البصل في الزيت، وضيف اللحمة والبهارات والصلصة لحد ما اللحمة تستوي والماء ينشف.", "دوّب الزبدة وقلّب فيها الدقيق دقيقتين، وضيف اللبن بالتدريج وقلّب لحد ما يتقل.", "اخلط المكرونة بكوباية بشاميل، وافرد نصها في صينية، وبعدها اللحمة، وبعدها باقي المكرونة.", "اخفق البيضة مع باقي البشاميل، وصبّه على الوش ورش الجبنة.", "ادخلها فرن 200 درجة من 30 إلى 35 دقيقة، وسيبها ترتاح 15 دقيقة قبل التقطيع."],
+      "en": ["Boil the pasta in salted water and drain it 2 minutes early.", "Soften the onion in the oil. Add the beef, spices and sauce and cook until the beef is done and dry.", "Melt the butter, stir in the flour for 2 minutes, then add the milk gradually until thick.", "Mix the pasta with a cup of béchamel. Layer half in a tray, then the beef, then the rest.", "Beat the egg into the remaining béchamel, pour over and top with cheese.", "Bake at 200°C for 30 to 35 minutes and rest for 15 minutes before slicing."]
+    }
+  },
+  {
+    "id": "stuffed-zucchini", "art": "zucchini", "category": "home", "budget": 1, "servings": 4, "minutes": 75, "calories": 500,
+    "name": {"ar": "محشي كوسة", "en": "Stuffed zucchini"},
+    "description": {"ar": "كوسة محشية أرز وخضرة، مستوية في صلصة طماطم.", "en": "Zucchini filled with rice and herbs, cooked in tomato sauce."},
+    "ingredients": [["zucchini", 12], ["rice", 300], ["tomato", 2], ["onion", 2], ["parsley", 4], ["sauce", 200], ["garlic", 3], ["oil", 4], ["spices", 2], ["salt", 1.5], ["water", 500]],
+    "steps": {
+      "ar": ["قوّر الكوسة واغسلها.", "شوّح البصل في الزيت، وضيف نص الصلصة والبهارات والملح 5 دقائق.", "اخلط الأرز المغسول والبقدونس والطماطم المفرومة مع التسبيكة.", "احشي الكوسة لحد تلات ترباعها، عشان الأرز بيكبر.", "رصّها في حلة، وصبّ عليها الماء مع باقي الصلصة والتوم.", "سيبها تغلي، وبعدها غطّيها على نار هادية 40 دقيقة لحد ما الأرز يستوي."],
+      "en": ["Core the zucchini and rinse them.", "Soften the onion in the oil, then add half the sauce, the spices and salt for 5 minutes.", "Mix the rinsed rice, parsley and chopped tomato into the sauce.", "Fill the zucchini three quarters full, as the rice expands.", "Pack them in a pot and pour over the water, remaining sauce and garlic.", "Bring to a boil, cover, and cook on low for 40 minutes until the rice is done."]
+    }
+  },
+  {
+    "id": "kofta-sauce", "art": "kofta", "category": "home", "budget": 2, "servings": 4, "minutes": 50, "calories": 440,
+    "name": {"ar": "كفتة بالصلصة", "en": "Kofta in tomato sauce"},
+    "description": {"ar": "صوابع كفتة طرية متسبكة في صلصة طماطم.", "en": "Tender beef kofta simmered in tomato sauce."},
+    "ingredients": [["mincedBeef", 500], ["sauce", 400], ["onion", 2], ["parsley", 3], ["garlic", 3], ["oil", 2], ["spices", 2], ["salt", 1], ["water", 200]],
+    "steps": {
+      "ar": ["ابشر بصلة واعصرها من الماء، واعجنها مع اللحمة والبقدونس والملح ونص البهارات.", "شكّل صوابع، وسيبها في التلاجة 10 دقائق.", "حمّر الكفتة في الزيت من كل ناحية وارفعها.", "في نفس الطاسة شوّح البصلة التانية والتوم، وضيف الصلصة والماء وباقي البهارات.", "رجّع الكفتة وغطّيها 20 دقيقة على نار هادية لحد ما تستوي من جوه."],
+      "en": ["Grate one onion and squeeze it dry. Knead with the beef, parsley, salt and half the spices.", "Shape into fingers and chill for 10 minutes.", "Brown the kofta in the oil on all sides and lift out.", "In the same pan cook the second onion and garlic, then add the sauce, water and remaining spices.", "Return the kofta, cover, and simmer for 20 minutes until cooked through."]
+    }
+  },
+  {
+    "id": "okra-beef", "art": "okra", "category": "home", "budget": 3, "servings": 4, "minutes": 90, "calories": 490,
+    "name": {"ar": "بامية باللحمة", "en": "Okra and beef stew"},
+    "description": {"ar": "طاجن بامية بلحمة طرية وليمون.", "en": "Okra stew with tender beef and lemon."},
+    "ingredients": [["beef", 500], ["okra", 500], ["sauce", 300], ["onion", 1], ["garlic", 5], ["lemon", 1], ["oil", 3], ["spices", 1], ["salt", 1], ["water", 600]],
+    "steps": {
+      "ar": ["حمّر اللحمة في الزيت، وضيف البصل والبهارات لحد ما يدبل.", "ضيف الماء وغطّي الحلة من 50 إلى 60 دقيقة لحد ما اللحمة تطرى.", "ضيف الصلصة والتوم والملح وسيبهم 5 دقائق.", "ضيف البامية وسيبها 20 دقيقة على نار هادية، وقلّبها بالراحة.", "اعصر الليمون على الوش وقدّمها مع أرز أو عيش."],
+      "en": ["Brown the beef in the oil, then add the onion and spices until soft.", "Add the water, cover, and simmer for 50 to 60 minutes until tender.", "Add the sauce, garlic and salt and cook for 5 minutes.", "Add the okra and simmer gently for 20 minutes, stirring with care.", "Squeeze over the lemon and serve with rice or bread."]
+    }
+  },
+  {
+    "id": "lentil-soup", "art": "lentil", "category": "home", "budget": 1, "servings": 4, "minutes": 40, "calories": 335,
+    "name": {"ar": "شوربة عدس", "en": "Lentil soup"},
+    "description": {"ar": "شوربة دافية وموفرة، بتتعمل في حلة واحدة.", "en": "A warm, low-cost soup made in one pot."},
+    "ingredients": [["lentils", 250], ["onion", 1], ["carrot", 1], ["potato", 1], ["tomato", 1], ["garlic", 3], ["oil", 2], ["spices", 1.5], ["salt", 1], ["water", 1200]],
+    "steps": {
+      "ar": ["اغسل العدس، وقطّع الخضار مكعبات.", "شوّح البصل والتوم في الزيت 3 دقائق.", "ضيف العدس وباقي الخضار والبهارات والماء، وسيبهم 25 دقيقة لحد ما كله يستوي.", "اضربهم في الخلاط أو بالهاند بلندر، وضيف الملح.", "رجّعها على النار 5 دقائق، وقدّمها مع ليمون وعيش محمّص."],
+      "en": ["Rinse the lentils and dice the vegetables.", "Cook the onion and garlic in the oil for 3 minutes.", "Add the lentils, remaining vegetables, spices and water. Simmer for 25 minutes until soft.", "Blend until smooth and add the salt.", "Heat for 5 more minutes and serve with lemon and toasted bread."]
+    }
+  },
+  {
+    "id": "ful-tomato", "art": "ful", "category": "fast", "budget": 1, "servings": 2, "minutes": 15, "calories": 390,
+    "name": {"ar": "فول بالطماطم", "en": "Ful with tomatoes"},
+    "description": {"ar": "فطار مصري مشبّع في ربع ساعة.", "en": "A filling Egyptian breakfast in 15 minutes."},
+    "ingredients": [["ful", 400], ["tomato", 2], ["onion", 1], ["garlic", 2], ["lemon", 1], ["oil", 2], ["spices", 1], ["salt", 0.5]],
+    "steps": {
+      "ar": ["شوّح البصل والتوم في الزيت 3 دقائق.", "ضيف الطماطم المقطعة والبهارات والملح 5 دقائق.", "ضيف الفول واهرس جزء منه بالشوكة، وسيبه 5 دقائق.", "اعصر الليمون وقدّمه سخن."],
+      "en": ["Cook the onion and garlic in the oil for 3 minutes.", "Add the chopped tomato, spices and salt for 5 minutes.", "Add the beans, mash some with a fork, and heat for 5 minutes.", "Squeeze over the lemon and serve hot."]
+    }
+  },
+  {
+    "id": "cheese-eggs", "art": "eggs", "category": "fast", "budget": 1, "servings": 2, "minutes": 10, "calories": 345,
+    "name": {"ar": "بيض بالجبنة", "en": "Cheese omelette"},
+    "description": {"ar": "أومليت طري في 10 دقائق.", "en": "A soft omelette in 10 minutes."},
+    "ingredients": [["egg", 4], ["cheese", 80], ["milk", 30], ["butter", 20], ["salt", 0.25]],
+    "steps": {
+      "ar": ["اخفق البيض مع اللبن والملح.", "دوّب الزبدة في طاسة على نار متوسطة.", "صبّ البيض، ولمّ الأطراف ناحية النص لحد ما يتماسك.", "رش الجبنة واطوي الأومليت، وسيبه دقيقة لحد ما الجبنة تسيح."],
+      "en": ["Whisk the eggs with the milk and salt.", "Melt the butter in a pan on medium heat.", "Pour in the eggs and draw the edges to the middle until set.", "Add the cheese, fold, and leave for a minute until it melts."]
+    }
+  },
+  {
+    "id": "tuna-salad", "art": "tuna", "category": "fast", "budget": 2, "servings": 2, "minutes": 10, "calories": 365,
+    "name": {"ar": "سلطة تونة", "en": "Tuna salad"},
+    "description": {"ar": "وجبة خفيفة ومن غير بوتاجاز.", "en": "A light meal with no cooking."},
+    "ingredients": [["tuna", 300], ["tomato", 2], ["cucumber", 2], ["pepper", 1], ["onion", 1], ["lemon", 1], ["oil", 2], ["salt", 0.25]],
+    "steps": {
+      "ar": ["صفّي التونة كويس.", "قطّع الخضار مكعبات صغيرة.", "اخلط الليمون والزيت والملح.", "قلّب الخضار مع الصوص، وحط التونة على الوش."],
+      "en": ["Drain the tuna well.", "Dice the vegetables small.", "Mix the lemon juice, oil and salt.", "Toss the vegetables in the dressing and top with the tuna."]
+    }
+  },
+  {
+    "id": "home-basbousa", "art": "basbousa", "category": "baking", "budget": 2, "servings": 12, "minutes": 60, "calories": 315,
+    "name": {"ar": "بسبوسة", "en": "Basbousa"},
+    "description": {"ar": "بسبوسة طرية بالشربات، على أصولها.", "en": "Soft semolina cake soaked in syrup."},
+    "ingredients": [["semolina", 400], ["sugar", 350], ["yogurt", 200], ["butter", 120], ["lemon", 0.5], ["bakingPowder", 1.5], ["vanilla", 1], ["water", 200]],
+    "steps": {
+      "ar": ["اعمل الشربات: اغلي 200 جم سكر مع الماء 8 دقائق، وضيف عصرة ليمون وسيبه يبرد.", "افرك السميد بالزبدة السايحة، وضيف باقي السكر والبيكنج بودر والفانيليا.", "ضيف الزبادي وقلّب من غير عجن، وافردها في صينية مدهونة.", "قطّعها مربعات، واخبزها على 180 درجة من 30 إلى 35 دقيقة لحد ما تتحمر.", "صبّ الشربات البارد عليها وهي سخنة، وسيبها ساعة تشرب."],
+      "en": ["For the syrup, boil 200 g of the sugar with the water for 8 minutes. Add a squeeze of lemon and cool.", "Rub the semolina with the melted butter, then add the remaining sugar, baking powder and vanilla.", "Fold in the yogurt without kneading and spread in a greased tray.", "Score into squares and bake at 180°C for 30 to 35 minutes until golden.", "Pour the cool syrup over the hot cake and leave for an hour to soak."]
+    }
+  },
+  {
+    "id": "rice-pudding", "art": "ricepudding", "category": "baking", "budget": 1, "servings": 5, "minutes": 45, "calories": 325,
+    "name": {"ar": "أرز بلبن", "en": "Rice pudding"},
+    "description": {"ar": "حلو بيتي كريمي من غير فرن.", "en": "A creamy home dessert with no oven."},
+    "ingredients": [["rice", 150], ["milk", 1000], ["sugar", 120], ["vanilla", 1], ["water", 300]],
+    "steps": {
+      "ar": ["اغسل الأرز واسلقه في الماء على نار هادية لحد ما يشربه.", "ضيف اللبن بالتدريج، وسيبه 25 دقيقة مع التقليب عشان ما يلزقش.", "لما القوام يتقل ضيف السكر، وقلّب 5 دقائق.", "ارفعه من على النار وضيف الفانيليا، ووزّعه في أطباق.", "قدّمه دافي، أو برّده وشيله في التلاجة."],
+      "en": ["Rinse the rice and cook it in the water on low heat until absorbed.", "Add the milk gradually and simmer for 25 minutes, stirring so it does not stick.", "When thick, add the sugar and stir for 5 minutes.", "Take off the heat, add the vanilla, and divide between bowls.", "Serve warm, or cool and keep in the fridge."]
+    }
+  },
+  {
+    "id": "pancakes", "art": "pancake", "category": "baking", "budget": 1, "servings": 4, "minutes": 25, "calories": 315,
+    "name": {"ar": "بان كيك", "en": "Pancakes"},
+    "description": {"ar": "بان كيك هش لفطار الإجازة.", "en": "Fluffy pancakes for a slow morning."},
+    "ingredients": [["flour", 200], ["milk", 250], ["egg", 1], ["sugar", 25], ["butter", 30], ["bakingPowder", 2], ["vanilla", 1], ["salt", 0.25]],
+    "steps": {
+      "ar": ["اخلط الدقيق والسكر والبيكنج بودر والملح.", "اخفق البيضة واللبن والفانيليا ونص الزبدة سايحة، وضيفهم على الدقيق وقلّب بسرعة.", "سيب الخليط يرتاح 5 دقائق.", "ادهن طاسة بباقي الزبدة، وصبّ نص مغرفة على نار متوسطة.", "اقلب البان كيك لما تظهر فقاقيع، وسيبه دقيقة على الوش التاني."],
+      "en": ["Mix the flour, sugar, baking powder and salt.", "Whisk the egg, milk, vanilla and half the butter, melted. Stir into the flour briefly.", "Rest the batter for 5 minutes.", "Grease a pan with the remaining butter and pour in half a ladle on medium heat.", "Flip when bubbles appear and cook the other side for a minute."]
+    }
+  }
+]
